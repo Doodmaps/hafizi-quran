@@ -1,0 +1,17 @@
+{
+  "id": "./",
+  "name": "Hafizi Quran — 13 Line Indian Mushaf",
+  "short_name": "Hafizi Quran",
+  "description": "13 Line Indian Hafizi Quran reader with auto-scroll and last-read tracking.",
+  "lang": "en",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f7f4ec",
+  "theme_color": "#164d38",
+  "icons": [
+    { "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
