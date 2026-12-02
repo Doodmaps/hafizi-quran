@@ -1,0 +1,347 @@
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  color-scheme: light;
+  --green: #164d38;
+  --green-dark: #103d2d;
+  --gold: #e5c77c;
+  --paper: #f3f1e9;
+  --ink: #26352d;
+  --muted: #758078;
+}
+
+html, body {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+button, input {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  min-height: 68px;
+  padding: 10px max(16px, calc((100% - 1120px) / 2));
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  background: var(--green);
+  color: #fff;
+  box-shadow: 0 2px 8px #0002;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo {
+  color: var(--gold);
+  font-size: 34px;
+  line-height: 1;
+}
+
+.brand h1 {
+  margin: 0 0 3px;
+  font-size: 19px;
+  font-weight: 700;
+}
+
+.brand small {
+  color: #e0e9e3;
+  font-size: 12px;
+}
+
+.loading-indicator {
+  color: #f1dfaa;
+  font-size: 12px;
+  text-align: right;
+}
+
+.app {
+  width: min(100% - 24px, 820px);
+  margin: 0 auto;
+}
+
+.intro {
+  padding: 28px 12px 18px;
+  text-align: center;
+}
+
+.intro h2 {
+  margin: 0 0 5px;
+  color: var(--green);
+  font-family: "Noto Naskh Arabic", "Traditional Arabic", serif;
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.intro p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.page-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-height: 64px;
+  margin-bottom: 14px;
+  padding: 10px;
+  border-radius: 11px;
+  background: #fff;
+}
+
+.nav-btn {
+  width: 38px;
+  height: 38px;
+  border: 0;
+  border-radius: 8px;
+  background: var(--green);
+  color: white;
+  font-size: 27px;
+  line-height: 1;
+}
+
+.nav-btn:disabled {
+  opacity: .4;
+  cursor: not-allowed;
+}
+
+#pageNumber {
+  width: 58px;
+  padding: 7px 4px;
+  border: 1px solid #d5d8d4;
+  border-radius: 6px;
+  text-align: center;
+  color: var(--ink);
+  background: #fff;
+}
+
+.page-total {
+  margin-left: -7px;
+  white-space: nowrap;
+}
+
+.reader-shell {
+  overflow: hidden;
+  border-radius: 11px;
+  background: #d9d5c9;
+}
+
+.pdf-viewer {
+  height: min(72vh, 900px);
+  min-height: 390px;
+  overflow: auto;
+  padding: 14px 10px;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+  scroll-behavior: auto;
+}
+
+.pdf-page {
+  width: 100%;
+  max-width: 650px;
+  margin: 0 auto 14px;
+  background: white;
+  box-shadow: 0 2px 10px #0002;
+}
+
+.pdf-page canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.reader-message {
+  min-height: 350px;
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  gap: 12px;
+  color: var(--ink);
+  text-align: center;
+  padding: 24px;
+}
+
+.reader-message p {
+  margin: 0;
+}
+
+.message-symbol {
+  color: var(--green);
+  font-size: 62px;
+}
+
+.controls {
+  margin: 16px 0 24px;
+  padding: 20px;
+  border-radius: 11px;
+  background: #fff;
+}
+
+.controls h2 {
+  margin: 0 0 15px;
+  font-size: 18px;
+}
+
+.control-buttons {
+  display: flex;
+  gap: 9px;
+}
+
+.control-buttons button,
+.continue-btn {
+  min-height: 42px;
+  border: 0;
+  border-radius: 7px;
+  padding: 10px 15px;
+  font-weight: 600;
+}
+
+.primary-btn, .continue-btn {
+  background: var(--green);
+  color: white;
+}
+
+.gold-btn {
+  background: var(--gold);
+  color: var(--ink);
+}
+
+.light-btn {
+  background: #eceeea;
+  color: var(--ink);
+}
+
+.speed-row {
+  margin-top: 20px;
+}
+
+.speed-row label {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+.speed-row label strong {
+  color: var(--green);
+  font-size: 13px;
+}
+
+#scrollSpeed {
+  width: 100%;
+  accent-color: var(--green);
+}
+
+.speed-hints {
+  display: flex;
+  justify-content: space-between;
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.continue-btn {
+  width: 100%;
+  margin-top: 18px;
+}
+
+.status {
+  min-height: 16px;
+  margin: 12px 0 0;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+footer {
+  padding: 0 12px 22px;
+  color: var(--muted);
+  text-align: center;
+  font-size: 12px;
+}
+
+@media (max-width: 600px) {
+  .header {
+    min-height: 62px;
+    padding: 9px 12px;
+  }
+
+  .brand h1 {
+    font-size: 16px;
+  }
+
+  .brand small {
+    font-size: 11px;
+  }
+
+  .logo {
+    font-size: 29px;
+  }
+
+  .loading-indicator {
+    max-width: 105px;
+    font-size: 11px;
+  }
+
+  .app {
+    width: calc(100% - 16px);
+  }
+
+  .intro {
+    padding: 20px 8px 14px;
+  }
+
+  .intro h2 {
+    font-size: 28px;
+  }
+
+  .page-toolbar {
+    gap: 9px;
+    min-height: 58px;
+  }
+
+  .pdf-viewer {
+    height: 70vh;
+    min-height: 340px;
+    padding: 7px 4px;
+  }
+
+  .controls {
+    padding: 15px;
+  }
+
+  .control-buttons {
+    gap: 7px;
+  }
+
+  .control-buttons button {
+    flex: 1;
+    padding: 10px 7px;
+    font-size: 13px;
+  }
+
+  .speed-row label {
+    font-size: 13px;
+  }
+}

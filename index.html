@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#164d38">
+  <title>Hafizi Quran — 13 Line Indian Mushaf</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="brand">
+      <span class="logo" aria-hidden="true">۞</span>
+      <div>
+        <h1>Hafizi Quran</h1>
+        <small>13 Line Indian Mushaf</small>
+      </div>
+    </div>
+    <span class="loading-indicator" id="loadingIndicator">Loading Quran…</span>
+  </header>
+
+  <main class="app">
+    <section class="intro">
+      <h2 lang="ar" dir="rtl">الْقُرْآنُ الْكَرِيمُ</h2>
+      <p>13 Line Hafizi Quran</p>
+    </section>
+
+    <nav class="page-toolbar" aria-label="Page navigation">
+      <button class="nav-btn" id="previousPage" type="button" aria-label="Previous page">‹</button>
+      <label for="pageNumber">Page</label>
+      <input id="pageNumber" type="number" min="1" value="1" inputmode="numeric">
+      <span class="page-total">/ <span id="totalPages">—</span></span>
+      <button class="nav-btn" id="nextPage" type="button" aria-label="Next page">›</button>
+    </nav>
+
+    <section class="reader-shell" aria-label="Quran pages">
+      <div id="pdfViewer" class="pdf-viewer">
+        <div class="reader-message">
+          <div class="message-symbol">۞</div>
+          <p>Loading your Quran PDF…</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="controls" aria-label="Reading controls">
+      <h2>Auto Scroll</h2>
+      <div class="control-buttons">
+        <button id="startScroll" class="primary-btn" type="button">▶ Start</button>
+        <button id="pauseScroll" class="gold-btn" type="button">Ⅱ Pause</button>
+        <button id="stopScroll" class="light-btn" type="button">■ Stop</button>
+      </div>
+
+      <div class="speed-row">
+        <label for="scrollSpeed">Scroll speed <strong><span id="speedValue">30</span> px/sec</strong></label>
+        <input id="scrollSpeed" type="range" min="5" max="140" step="1" value="30">
+        <div class="speed-hints"><span>Slow</span><span>Fast</span></div>
+      </div>
+
+      <button id="continueReading" class="continue-btn" type="button">Continue Last Read</button>
+      <p id="status" class="status" role="status">Preparing Quran…</p>
+    </section>
+  </main>
+
+  <footer>Hafizi Quran Reader · 13 Line Indian Mushaf</footer>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>
